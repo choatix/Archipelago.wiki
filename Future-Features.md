@@ -1,4 +1,5 @@
 
 Future features development have decided to incorporate.
 
-[Arbitrary Link Text](Home)
+[Planned for 0.0.4](0.0.4)
+[Planned for near releases](0.0.4+)

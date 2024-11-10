@@ -1,5 +1,10 @@
 Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapon to progress.
 
+Some stages have different sections of progression to describe where in the level, when vehicle or weapon restrictions are in place. For more information throughout the weapons section, refer to the stage section.
+
+# Stages By Weapon
+
+
 ### Pistol : 1 
  *  Westopolis
  * Lethal Highway
@@ -322,23 +327,21 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Lethal Pole 
 
 
-###  Lethal Highway-1 
+###  Lethal Highway-1 (Key Door)
  * Gatling Gun 
 
+###  Cryptic Castle 
+ * Egg Spear
+ * Cryptic Torch 
 
-###  Cryptic Castle-1 
+###  Cryptic Castle-1 (Requires Cryptic Torch)
  * Egg Gun
  * Egg Bazooka
  * Black Sword 
 
 
-###  Cryptic Castle-2 
+###  Cryptic Castle-2 (Requires Black Hawk)
  * Light Shot 
-
-
-###  Cryptic Castle 
- * Egg Spear
- * Cryptic Torch 
 
 
 ###  Prison Island 
@@ -349,13 +352,15 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Prison Branch 
 
 
-###  Prison Island-2 
+###  Prison Island (Requires Air Saucer)
+ * Worm Shooter
+ * Black Sword 
+
+
+###  Prison Island (Key Door)
  * Tank Cannon 
 
 
-###  Prison Island-1 
- * Worm Shooter
- * Black Sword 
 
 
 ###  Circus Park 
@@ -400,7 +405,7 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Egg Spear 
 
 
-###  Mad Matrix-1 
+###  Mad Matrix-1 (Requires Egg Gun)
  * Wide Worm Shooter 
 
 
@@ -421,7 +426,7 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * RPG 
 
 
-###  The Ark-1 
+###  The Ark-1 (Requires Black Volt)
  * Heavy Machine Gun
  * Gatling Gun
  * 4-Shot RPG 
@@ -446,7 +451,7 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Iron Pole 
 
 
-###  Iron Jungle-1 
+###  Iron Jungle-1 (Key Door) 
  * Tank Cannon 
 
 
@@ -460,7 +465,7 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Gadget Pole 
 
 
-###  Space Gadget-1 
+###  Space Gadget-1 (Requires Air Saucer)
  * Grenade Launcher
  * Vacuum Pod 
 
@@ -481,8 +486,11 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Splitter
  * Fortress Pole 
 
+###  Black Comet 
+ * Flash Shot 
 
-###  Black Comet-1 
+
+###  Black Comet-1 (Requires Air Saucer)
  * Heavy Machine Gun
  * Bazooka
  * Black Barrel
@@ -493,11 +501,7 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Refractor 
 
 
-###  Black Comet 
- * Flash Shot 
-
-
-###  Black Comet-2 
+###  Black Comet-2 (Key Door)
  * Tank Cannon 
 
 
@@ -526,6 +530,6 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
  * Haunt Pole 
 
 
-###  Final Haunt-1 
+###  Final Haunt-1 (Requires Vacuum Weapon)
  * Heavy Shot
  * Big Barrel 

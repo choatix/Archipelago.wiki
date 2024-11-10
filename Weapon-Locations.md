@@ -2,12 +2,20 @@ Weapons in Shadow the Hedgehog are unique to stages. Some checks require a weapo
 
 Some stages have different sections of progression to describe where in the level, when vehicle or weapon restrictions are in place. For more information throughout the weapons section, refer to the stage section.
 
+This document leaves out Shadow Boxes, which contain the unlockable weapons, which are handled as part of archipelago by default even without weaponsanity flags being set. For reference, the only stages where the Shadow Box cannot be obtained without a prior requirements are:
+* Cryptic Castle
+* Prison Island
+* Mad Matrix
+* The Ark
+* Black Comet
+
 # Stages By Weapon
 
 
 ### Pistol : 1 
  *  Westopolis
  * Lethal Highway
+ * Central City
  * The Doom
  * Death Ruins
  * Iron Jungle 
@@ -20,6 +28,7 @@ Some stages have different sections of progression to describe where in the leve
  * Lethal Highway
  * Prison Island
  * Circus Park
+ * Central City
  * The Doom
  * Death Ruins
  * Lost Impact 
@@ -29,6 +38,7 @@ Some stages have different sections of progression to describe where in the leve
  *  Lethal Highway
  * Prison Island
  * Circus Park
+ * Central City
  * The Doom
  * Death Ruins
  * The Ark
@@ -41,6 +51,7 @@ Some stages have different sections of progression to describe where in the leve
 
 ### Heavy Machine Gun : 4 
  *  Circus Park
+ * Central City-1
  * The Doom
  * Iron Jungle
  * The Ark-1
@@ -73,6 +84,7 @@ Some stages have different sections of progression to describe where in the leve
  * Lethal Highway
  * Cryptic Castle-2
  * Prison Island
+ * Central City
  * Death Ruins
  * Space Gadget 
 
@@ -82,6 +94,7 @@ Some stages have different sections of progression to describe where in the leve
  * Glyphic Canyon
  * Lethal Highway
  * Prison Island
+ * Central City
  * Death Ruins
  * Space Gadget
  * Black Comet 
@@ -106,7 +119,8 @@ Some stages have different sections of progression to describe where in the leve
 
 
 ### Bazooka : 13 
- *  Death Ruins
+ *  Central City
+ * Death Ruins
  * Black Comet-1
  * Cosmic Fall 
 
@@ -199,6 +213,7 @@ Some stages have different sections of progression to describe where in the leve
  * Glyphic Canyon
  * Cryptic Castle-1
  * Prison Island-1
+ * Central City
  * Sky Troops
  * Air Fleet
  * Final Haunt 
@@ -290,7 +305,9 @@ Some stages have different sections of progression to describe where in the leve
 
 
 ### Haunt Pole : 55 
- *  Final Haunt
+ *  Final Haunt 
+
+
 
 # Weapons By Stage:
 ###  Westopolis 
@@ -374,8 +391,19 @@ Some stages have different sections of progression to describe where in the leve
 
 
 ###  Central City 
+ * Pistol
+ * Sub Machine Gun
+ * Semi Automatic Rifle
+ * Light Shot
+ * Flash Shot
+ * Bazooka
  * Vacuum Pod
+ * Black Sword
  * Stop Sign 
+
+
+###  Central City-1 (Requires Car)
+ * Heavy Machine Gun 
 
 
 ###  The Doom 
